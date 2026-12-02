@@ -94,13 +94,13 @@ const NOODLE_ITEMS = [
   { n:"酸辣麵", p:70, hot:"辣" }, { n:"醋醬", p:60 },
 ];
 const LISTS = [
-  { title:"水餃與餛飩", sub:"紅油抄手、鮮蝦餛飩可選辣或不辣", items:[
+  { title:"水餃與餛飩", items:[
     { n:"水餃", p:6, unit:"顆", note:"最少 5 顆" },
     { n:"牛肉湯餃", p:100, note:"10 粒" },
     { n:"豬骨湯餃", p:100, note:"10 粒" },
     { n:"酸辣湯餃", p:100, note:"10 粒", hot:"辣" },
-    { n:"紅油抄手", p:90 },
-    { n:"鮮蝦餛飩", p:90 },
+    { n:"紅油抄手", p:90, note:"可選辣／不辣" },
+    { n:"鮮蝦餛飩", p:90, note:"可選辣／不辣" },
     { n:"冷凍水餃", p:300, note:"1 包 50 粒" },
   ]},
   { title:"湯品與小菜", items:[
@@ -116,7 +116,6 @@ const noodleCard = `
   <section class="card">
     <h2>麵類</h2>
     <div class="chips">${NOODLES.map(k => `<span>${k}</span>`).join("")}</div>
-    <p class="sub">麵種任選・加大每碗 +${UPSIZE} 元</p>
     <table class="ntable">
       <thead><tr><th>品項</th><th>一般</th><th>加大</th></tr></thead>
       <tbody>${NOODLE_ITEMS.map(it => `
